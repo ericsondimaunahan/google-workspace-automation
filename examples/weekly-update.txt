@@ -1,0 +1,11 @@
+SLIDE 1
+{{TEAM}} weekly update
+Week of {{WEEK_OF}}
+
+SLIDE 2
+Biggest win
+{{WIN}}
+
+SLIDE 3
+What’s next
+{{NEXT_STEP}}

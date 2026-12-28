@@ -1,0 +1,14 @@
+PROJECT BRIEF
+
+Project: {{PROJECT}}
+Owner: {{OWNER}}
+Date: {{DATE}}
+
+Purpose
+Describe what this project is meant to change.
+
+Success criteria
+List the outcomes you’ll use to judge whether the project worked.
+
+Next step
+Name the next decision and who is responsible.
