@@ -3,7 +3,7 @@
 // How to use: replace PASTE_FOLDER_ID_HERE below with your folder's ID, then run buildDriveInventory.
 // Safe: it only reads the folder and adds a new tab. It never moves, deletes, or shares files.
 // Paste into a spreadsheet-bound Apps Script project. Run buildDriveInventory.
-const DRIVE_FOLDER_ID = 'PASTE_FOLDER_ID_HERE';
+const DRIVE_FOLDER_ID = '0ByiZ0CoIZR-RSnFFOS1rR2pUbnM?resourcekey=0-QwsbgvyT6yFuAo5kKXMArw';
 const DRIVE_MAX_FILES = 500;
 
 function buildDriveInventory() {
